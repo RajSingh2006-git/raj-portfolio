@@ -8,7 +8,7 @@ A static portfolio website (HTML, CSS, JavaScript). No build step or dependencie
 - `js/main.js` – before/after recall toggle
 
 ## Run locally
-Open `index.html` in a browser, or run `python3 -m http.server` and visit http://localhost:8000.
+Open `index.html` in a browser, or run `python3 -m http.server` and visit raj-portfolio-drab-delta.vercel.app
 
 ## Deploy
 Upload the folder to GitHub Pages, Netlify or Vercel. For GitHub Pages: push to a repo, then Settings > Pages > deploy from the main branch.
