@@ -1,0 +1,56 @@
+:root{--bg:#F6F5F2;--surface:#FFFFFF;--ink:#0F1C2E;--muted:#55606E;--line:#D9D6CE;--gold:#8A6D2F;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1522;--surface:#122033;--ink:#ECE8DD;--muted:#A3AEBB;--line:#27384D;--gold:#D2B26A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B1522;--surface:#122033;--ink:#ECE8DD;--muted:#A3AEBB;--line:#27384D;--gold:#D2B26A;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;margin:0;line-height:1.1}
+a{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+nav{display:flex;justify-content:center;gap:32px;flex-wrap:wrap;padding:26px 0;border-bottom:1px solid var(--line)}
+nav a{color:var(--muted);text-decoration:none;font-size:.95rem}nav a:hover{color:var(--gold)}
+.hero{text-align:center;padding:96px 0 80px}
+h1{font-size:clamp(3.4rem,11vw,6.4rem);font-weight:400;letter-spacing:.01em}
+.role{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.6rem;color:var(--gold);margin:14px 0 8px}
+.loc{color:var(--muted);margin:0 0 30px;font-size:.95rem}
+.rule{width:64px;height:1px;background:var(--gold);margin:0 auto 30px}
+.lead{max-width:58ch;margin:0 auto;color:var(--ink)}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.btn{padding:12px 30px;text-decoration:none;border:1px solid var(--gold);border-radius:2px;font-weight:500;letter-spacing:.02em}
+.btn.p{background:var(--gold);color:var(--bg)}
+.btn.s{color:var(--gold)}
+.probe{max-width:460px;margin:0 auto 90px;background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:28px;text-align:center}
+.probe h2{font-size:1.5rem;margin-bottom:4px}
+.probe p{margin:0 0 18px;color:var(--muted);font-size:.95rem}
+.tog{display:inline-flex;border:1px solid var(--gold);border-radius:2px;overflow:hidden;margin-bottom:20px}
+.tog button{padding:8px 18px;border:0;background:transparent;color:var(--gold);font:500 .92rem "Source Sans 3",sans-serif;cursor:pointer}
+.tog button[aria-pressed="true"]{background:var(--gold);color:var(--bg)}
+.big{font:500 4.4rem/1 "Cormorant Garamond",Georgia,serif;color:var(--gold)}
+.bar{height:3px;background:var(--line);margin:12px 0 10px}
+.bar i{display:block;height:100%;width:45%;background:var(--gold);transition:width .6s}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}html{scroll-behavior:auto}}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2.t{font-size:2.6rem;text-align:center;margin-bottom:46px}
+.meta{color:var(--muted);font-size:.95rem}
+.proj{padding:34px 0;border-bottom:1px solid var(--line);text-align:center}
+.proj:last-child{border:0}
+.proj h3{font-size:2rem;margin-bottom:4px}
+.stats{display:flex;gap:40px;justify-content:center;flex-wrap:wrap;margin:24px 0}
+.stats b{display:block;font:500 2.3rem/1 "Cormorant Garamond",Georgia,serif;color:var(--gold)}
+.stats span{font-size:.9rem;color:var(--muted)}
+ul{padding:0;margin:14px auto;list-style:none;max-width:62ch}
+li{margin:8px 0}
+.proj li{color:var(--ink)}
+.skills{display:grid;grid-template-columns:190px 1fr;gap:16px 36px;max-width:760px;margin:0 auto}
+.skills dt{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;color:var(--gold)}
+.skills dd{margin:0;color:var(--muted)}
+.job{text-align:center}.job h3{font-size:2rem}
+.job ul{text-align:left;padding-left:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.item{margin-bottom:24px}.item b{display:block;font:500 1.35rem "Cormorant Garamond",Georgia,serif}
+.certs li{padding:8px 0;border-bottom:1px solid var(--line);margin:0}
+footer{border-top:1px solid var(--line);padding:72px 0 56px;text-align:center}
+footer a{margin:0 14px}
+@media(max-width:760px){.skills,.two{grid-template-columns:1fr;gap:6px}.two{gap:30px}.hero{padding:64px 0 56px}}
